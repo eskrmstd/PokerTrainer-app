@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- The icon of the app, made in this project. The background fills the full square, and the two cards stay in
+       the central circle (radius 40 %), so that a phone can cut the icon to a circle or a rounded square. -->
+  <rect width="512" height="512" fill="#1e5e3a"/>
+  <circle cx="256" cy="256" r="200" fill="#247044"/>
+  <g transform="translate(206 262) rotate(-12)">
+    <rect x="-72" y="-100" width="144" height="200" rx="16" fill="#ffffff" stroke="#c9ced4" stroke-width="4"/>
+    <path transform="scale(1.1)" fill="#c62828"
+          d="M0 34 C-26 14 -44 -2 -44 -18 C-44 -32 -33 -42 -21 -42 C-11 -42 -3 -36 0 -27 C3 -36 11 -42 21 -42 C33 -42 44 -32 44 -18 C44 -2 26 14 0 34 Z"/>
+  </g>
+  <g transform="translate(306 250) rotate(10)">
+    <rect x="-72" y="-100" width="144" height="200" rx="16" fill="#ffffff" stroke="#c9ced4" stroke-width="4"/>
+    <path transform="scale(1.1)" fill="#1a1a1a"
+          d="M0 -44 C-26 -24 -44 -8 -44 8 C-44 22 -33 32 -21 32 C-12 32 -5 27 -2 21 L-10 46 L10 46 L2 21 C5 27 12 32 21 32 C33 32 44 22 44 8 C44 -8 26 -24 0 -44 Z"/>
+  </g>
+</svg>
