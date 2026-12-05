@@ -583,3 +583,200 @@ kbd {
     .loading-progress-text:after {
         content: var(--blazor-load-percentage-text, "Chargement");
     }
+
+/* The link to the other page, adjacent to the title. The link is a touch target of 44 px or more. */
+.page-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 0.25rem;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+    .train-header .page-link {
+        margin-right: auto;
+    }
+
+/* The Statistics page: one column on a phone; from 900 px, the progress and the weak points are adjacent. */
+.stats {
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    margin: 0 0 0.75rem;
+}
+
+    .page-header h1 {
+        font-size: 1.1rem;
+        margin: 0;
+    }
+
+.stats h2 {
+    font-size: 1rem;
+    margin: 1.25rem 0 0.5rem;
+}
+
+.stats-body > .notice {
+    margin: 0.5rem 0;
+}
+
+@media (min-width: 900px) {
+    .stats {
+        max-width: 66rem;
+    }
+
+    .stats-body {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        column-gap: 2rem;
+        align-items: start;
+    }
+
+        .stats-body > .notice, .all-time, .erase {
+            grid-column: 1 / -1;
+        }
+}
+
+/* The bar chart of the progress by week. On a phone, the hands and the sessions go under the bar. */
+.week-chart {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.week {
+    display: grid;
+    grid-template-columns: 3.75rem minmax(0, 1fr) 3rem;
+    align-items: center;
+    column-gap: 0.6rem;
+    padding: 0.25rem 0;
+    font-size: 0.9rem;
+}
+
+.week-date {
+    color: var(--muted);
+}
+
+.week-bar {
+    height: 0.9rem;
+    background: #eef2f6;
+    border-radius: 0.25rem;
+    overflow: hidden;
+}
+
+.week-fill {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+}
+
+.week-accuracy {
+    text-align: right;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.week-detail {
+    grid-column: 2 / -1;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+/* The selector of the dimension: each label is a touch target of 44 px or more. */
+.dimensions {
+    border: 0;
+    margin: 0 0 0.5rem;
+    padding: 0;
+}
+
+    .dimensions legend {
+        padding: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+    }
+
+    .dimensions label {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        min-height: 44px;
+        margin-right: 1rem;
+        cursor: pointer;
+    }
+
+    .dimensions input {
+        width: 1.15rem;
+        height: 1.15rem;
+        margin: 0;
+        accent-color: var(--accent);
+    }
+
+.dimension-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+    .dimension-table th, .dimension-table td {
+        padding: 0.45rem 0.3rem;
+        border-bottom: 1px solid var(--line);
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .dimension-table thead th {
+        color: var(--muted);
+        font-size: 0.8rem;
+        font-weight: 600;
+        vertical-align: bottom;
+    }
+
+    .dimension-table th:first-child {
+        text-align: left;
+    }
+
+    .dimension-table tbody th {
+        font-weight: 600;
+    }
+
+/* The erase of the history: a question with two buttons before the erase. */
+.erase {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+}
+
+    .erase button {
+        min-height: 44px;
+        min-width: 44px;
+        padding: 0.5rem 0.75rem;
+        font: inherit;
+        font-weight: 600;
+        color: var(--ink);
+        background: #eef2f6;
+        border: 1px solid var(--line);
+        border-radius: 0.5rem;
+        cursor: pointer;
+    }
+
+    .erase .erase-confirm {
+        color: #ffffff;
+        background: var(--major);
+        border-color: var(--major);
+    }
+
+.erase-question {
+    margin: 0 0 0.5rem;
+}
+
+.erase-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
