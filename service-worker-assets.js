@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "okTDscQv",
+  "version": "Qx7NCTMM",
   "assets": [
     {
       "hash": "sha256-uinw880MgtNSwa6zDvz+VRVNz8N6X8HTNBLwiDW9q0o=",
@@ -58,12 +58,12 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.JSInterop.WebAssembly.vjcfjtelwd.wasm"
     },
     {
-      "hash": "sha256-T4g+6gB4fqW2gg08clP71JCHdWfAgQHbCCue53ZASN0=",
-      "url": "_framework/PokerTrainer.Core.dt5ln4uqs6.wasm"
+      "hash": "sha256-AswZTPlTaZXYSaP2iQa9CcQ3xCHw9HoPGofNpL4FUhQ=",
+      "url": "_framework/PokerTrainer.Core.2rby8v6mjw.wasm"
     },
     {
-      "hash": "sha256-7q9Db3kdguD1oI4NTLM8NtzifMdmgSS9WGHq/vEp2To=",
-      "url": "_framework/PokerTrainer.Web.eh2u88s8xj.wasm"
+      "hash": "sha256-sgHMVxiBbcGgDk8KdqYuu/UBKLFAp8WPVTB4piRCFXE=",
+      "url": "_framework/PokerTrainer.Web.2vv8bo2188.wasm"
     },
     {
       "hash": "sha256-VXYVNglDhbC0tuw6GdpS4JY7TethU1IN6eMWuDL2v3g=",
@@ -158,8 +158,8 @@ self.assetsManifest = {
       "url": "_framework/dotnet.runtime.v06hirbjsv.js"
     },
     {
-      "hash": "sha256-dLc1+1G2sEr5vzHJXDcGKSGtssD6qER9Xk70W/PA0m4=",
-      "url": "_framework/dotnet.s8tmntspuo.js"
+      "hash": "sha256-XlfB+8zf7MZCC4N0bvh1CwmhLifFlFl+prSVupHz7KM=",
+      "url": "_framework/dotnet.yrfyf53gy8.js"
     },
     {
       "hash": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -174,7 +174,7 @@ self.assetsManifest = {
       "url": "_framework/icudt_no_CJK.lfu7j35m59.dat"
     },
     {
-      "hash": "sha256-yBvNWxDmib1qEkEmIfgBq28ERtQk18S7wXWQD6PzGsk=",
+      "hash": "sha256-+SEVYpfoqjnVwqcR3QD9K1suYvLajgWc0gYrPTfu9RQ=",
       "url": "css/app.css"
     },
     {
@@ -194,7 +194,7 @@ self.assetsManifest = {
       "url": "icon.svg"
     },
     {
-      "hash": "sha256-/MNoLWu0mLkO5uCF2Va3acf7GWKL5k8ooIYpLpLwTyw=",
+      "hash": "sha256-kkOpgkLKQhMcIgYUJwFBViLWUstEE3DCmYISxRXxGyo=",
       "url": "index.html"
     },
     {

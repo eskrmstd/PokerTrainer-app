@@ -287,6 +287,28 @@ h1:focus {
 
 /* Each control has a touch target of 44 px or more (APP_PLAN.md, "Browser shell").
    9rem gives two columns on a phone (2 x 2 for four actions) and one row in the 40rem column of a PC. */
+/* The line of the previous scenario. The area keeps its height also when it is empty, so the scenario and the
+   buttons do not move after a best grade. The line wraps to two lines on a phone. */
+.previous {
+    min-height: 2.8em;
+    margin-bottom: 0.25rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+    .previous p {
+        margin: 0;
+        border-left: 4px solid var(--best);
+        padding-left: 0.5rem;
+    }
+
+@media (min-width: 600px) {
+    .previous {
+        min-height: 1.4em;
+    }
+}
+
 .actions {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
