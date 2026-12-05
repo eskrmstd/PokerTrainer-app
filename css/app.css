@@ -13,6 +13,11 @@
     --act-call: #8fd19e;
     --act-raise: #f4a261;
     --act-allin: #c3a6ef;
+    /* The colors of the table view. */
+    --felt: #2f6f4f;
+    --felt-ink: #ffffff;
+    --hero-seat: #e3eefb;
+    --folded-seat: #f1f3f4;
 }
 
 html {
@@ -155,17 +160,95 @@ h1:focus {
     padding: 0.75rem 1rem;
 }
 
-.table-size {
-    color: var(--muted);
-    font-size: 0.9rem;
-    margin: 0;
+/* The table view: an oval with one seat for each player, the hero at the bottom (TableView.SeatStyle places the seats).
+   The height stays small, so that on a phone the scenario, the actions, and "Main suivante" fit on one screen. */
+.table-view {
+    position: relative;
+    aspect-ratio: 2 / 1;
+    max-height: 13rem;
+    margin: 0 auto 0.75rem;
+    font-size: 0.75rem;
 }
 
-.opponents {
-    list-style: none;
-    margin: 0.25rem 0 0.75rem;
-    padding: 0;
-    font-size: 1.05rem;
+.felt {
+    position: absolute;
+    inset: 14% 9%;
+    border-radius: 50%;
+    background: var(--felt);
+    color: var(--felt-ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+    .felt p {
+        margin: 0;
+    }
+
+.table-size {
+    font-weight: 600;
+}
+
+.seat {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    min-width: 3.4rem;
+    padding: 0.15rem 0.35rem;
+    border: 1px solid var(--line);
+    border-radius: 0.4rem;
+    background: var(--paper);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+.seat-position {
+    font-weight: 700;
+}
+
+    .seat.hero-seat {
+        border: 2px solid var(--accent);
+        background: var(--hero-seat);
+        font-size: 0.9rem;
+    }
+
+    .seat.folded {
+        color: var(--muted);
+        background: var(--folded-seat);
+        border-style: dashed;
+    }
+
+    .seat.raise {
+        background: var(--act-raise);
+    }
+
+    .seat.allin {
+        background: var(--act-allin);
+    }
+
+    .seat.call {
+        background: var(--act-call);
+    }
+
+/* The dealer button: a round mark on the corner of the seat of the button. */
+.dealer {
+    position: absolute;
+    top: -0.55rem;
+    right: -0.55rem;
+    width: 1.1rem;
+    height: 1.1rem;
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1.1rem;
+    text-align: center;
 }
 
 .hero {
