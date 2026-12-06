@@ -18,6 +18,8 @@
     --felt-ink: #ffffff;
     --hero-seat: #e3eefb;
     --folded-seat: #f1f3f4;
+    --card-back: #1f4e8c;
+    --chip: #f2c14e;
 }
 
 html {
@@ -187,6 +189,13 @@ h1:focus {
         margin: 0;
     }
 
+    /* A narrow note leaves room for the card backs and the chip marks of the side seats. */
+    .felt .table-note {
+        max-width: 6rem;
+        font-size: 0.55rem;
+        line-height: 1.15;
+    }
+
 .table-size {
     font-weight: 600;
 }
@@ -211,6 +220,8 @@ h1:focus {
 }
 
     .seat.hero-seat {
+        flex-direction: row;
+        gap: 0.3rem;
         border: 2px solid var(--accent);
         background: var(--hero-seat);
         font-size: 0.9rem;
@@ -232,6 +243,73 @@ h1:focus {
 
     .seat.call {
         background: var(--act-call);
+    }
+
+/* The card backs and the chip mark of a seat, between the seat and the centre (TableView.FrontStyle places them). */
+.seat-front {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 0.15rem;
+    color: var(--felt-ink);
+    font-size: 0.6rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+    .seat-front.side {
+        flex-direction: column;
+        gap: 0.1rem;
+    }
+
+.card-backs {
+    display: inline-flex;
+}
+
+.card-back {
+    width: 0.45rem;
+    height: 0.65rem;
+    border: 1px solid var(--paper);
+    border-radius: 2px;
+    background: var(--card-back);
+}
+
+    .card-back + .card-back {
+        margin-left: -0.2rem;
+        transform: rotate(10deg);
+    }
+
+.seat-bet {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15rem;
+}
+
+/* A chip: a round mark with a dashed edge, a CSS shape with no image. */
+.chip {
+    width: 0.55rem;
+    height: 0.55rem;
+    border: 2px dashed var(--paper);
+    border-radius: 50%;
+    background: var(--chip);
+}
+
+.hero-cards {
+    display: inline-flex;
+    gap: 0.15rem;
+}
+
+.mini-card {
+    padding: 0 0.15rem;
+    border: 1px solid var(--line);
+    border-radius: 0.2rem;
+    background: var(--paper);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+    .mini-card.red {
+        color: var(--red-suit);
     }
 
 /* The dealer button: a round mark on the corner of the seat of the button. */
